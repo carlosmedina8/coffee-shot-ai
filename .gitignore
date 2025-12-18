@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.pyc
+venv/
+.env
+
+# Ultralytics / YOLO
+runs/
+!runs/**/results.png
+!runs/**/confusion_matrix.png
+!runs/**/results.csv
+dataset/final_split/
+
+# Dataset
+dataset/raw/
+
+# macOS
+.DS_Store
+
+# Xcode
+DerivedData/
+*.xcuserstate
+*.xccheckout
+*.xcuserdatad/
